@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1088186107579",
+    "project_id": "callapp-58b63",
+    "storage_bucket": "callapp-58b63.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1088186107579:android:6f5c91b661623cce08cb9e",
+        "android_client_info": {
+          "package_name": "com.example.call_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBV0Uf4QQf69s7j5he1Upe9-bG4TgfdPC8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
